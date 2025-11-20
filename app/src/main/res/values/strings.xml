@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Borisov_0101</string>
+    <string name="converter">Конвертер единиц информации</string>
+    <string name="enter">Начать</string>
+    <string name="vvod">Введите число</string>
+    <string name="rez">Результат</string>
+    <string name="btn2">Вычислить</string>
+</resources>
